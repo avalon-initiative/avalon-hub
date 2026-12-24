@@ -25,6 +25,12 @@ updates:
       prefix: "[noissue] - "
     # GitHub Packages needs a token Dependabot does not have; these exact pins are bumped by hand
     ignore:
+      # vue-tsc and typescript-eslint do not support TypeScript 7
+      - dependency-name: "typescript"
+        versions: ["7.x"]
+      # Vite 8 peers on Sass 1
+      - dependency-name: "sass"
+        versions: ["2.x"]
       - dependency-name: "@avalon-initiative/*"
     groups:
       npm-minor-patch:
