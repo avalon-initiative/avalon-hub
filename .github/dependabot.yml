@@ -23,6 +23,9 @@ updates:
       - "developer-experience"
     commit-message:
       prefix: "[noissue] - "
+    # GitHub Packages needs a token Dependabot does not have; these exact pins are bumped by hand
+    ignore:
+      - dependency-name: "@avalon-initiative/*"
     groups:
       npm-minor-patch:
         update-types: ["minor", "patch"]
